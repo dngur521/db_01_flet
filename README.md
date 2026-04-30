@@ -2,6 +2,8 @@
 
 # Flet 기초
 
+<img width="868" height="586" alt="image" src="https://github.com/user-attachments/assets/4466e921-ae30-4c68-a66c-fc6f035bec1d" />
+
 https://nano5.notion.site/Flet-34fdaf211d428077aec0f5d2cff2c1a9?source=copy_link
 
 ---
