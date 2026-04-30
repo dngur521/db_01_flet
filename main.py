@@ -22,7 +22,8 @@ def main(page: ft.Page):
     )
 
     def minus_click(e):
-        text_counter.value = str(int(text_counter.value) - 1)
+        if not int(text_counter.value) < 1:
+            text_counter.value = str(int(text_counter.value) - 1)
 
     def plus_click(e):
         text_counter.value = str(int(text_counter.value) + 1)
